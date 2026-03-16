@@ -31,7 +31,6 @@ const contactItems = [
 export default function Contact() {
   const formRef = useRef(null)
   const [status, setStatus] = useState('idle') // idle | sending | success | error
-
   const handleSubmit = async (e) => {
     e.preventDefault()
     setStatus('sending')
@@ -80,14 +79,25 @@ export default function Contact() {
                   {item.title}
                 </h3>
                 {item.href ? (
-                  <a
-                    href={item.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-gray-400 text-sm hover:text-white transition-colors"
-                  >
-                    {item.content}
-                  </a>
+                  item.title === '飞书' ? (
+                    <a
+                      href={item.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-block mt-1 px-3 py-1.5 rounded-lg text-xs border border-green-glow/30 text-green-glow hover:bg-green-glow/10 transition-all duration-200"
+                    >
+                      {item.content}
+                    </a>
+                  ) : (
+                    <a
+                      href={item.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-gray-400 text-sm hover:text-white transition-colors"
+                    >
+                      {item.content}
+                    </a>
+                  )
                 ) : (
                   <p className="text-gray-400 text-sm">{item.content}</p>
                 )}

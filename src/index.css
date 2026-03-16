@@ -7,8 +7,10 @@
 :root {
   --pink-glow: rgba(244, 114, 182, 0.15);
   --green-glow: rgba(74, 222, 128, 0.12);
+  --blue-glow: rgba(103, 232, 249, 0.12);
   --pink-border: rgba(244, 114, 182, 0.2);
   --green-border: rgba(74, 222, 128, 0.2);
+  --blue-border: rgba(103, 232, 249, 0.2);
 }
 
 * {
@@ -66,6 +68,17 @@ body {
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
     border: 1px solid rgba(74, 222, 128, 0.15);
+  }
+
+  .glass-card-blue {
+    background: rgba(17, 24, 39, 0.6);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(103, 232, 249, 0.15);
+  }
+
+  .glow-blue {
+    box-shadow: 0 0 40px rgba(103, 232, 249, 0.15), 0 0 80px rgba(103, 232, 249, 0.05);
   }
 
   /* 光晕效果 */

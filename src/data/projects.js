@@ -19,11 +19,11 @@ export const projects = [
   },
   {
     id: 3,
-    title: '个人作品展示网站',
-    subtitle: '莫奈睡莲风格的创意设计',
-    description: '以莫奈《睡莲》为灵感，设计了这个融合艺术与技术的个人展示平台。',
-    tags: ['网页设计', '前端开发', '创意设计'],
-    link: null,
-    color: 'pink',
+    title: 'MetaSight',
+    subtitle: 'AI 驱动的东方命理解读平台',
+    description: '将千年命理智慧与现代 AI 融合，通过八字命盘生成千字深度报告，以 3D 星云图可视化百年人生轨迹。从 0 到 1 独立完成产品设计与上线。',
+    tags: ['AI 产品', '命理 × 科技', '独立开发'],
+    link: 'https://www.metasight.cloud/zh',
+    color: 'blue',
   },
 ]

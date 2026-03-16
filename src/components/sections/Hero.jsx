@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import avatarImg from '../../assets/avatar.jpg'
 
 export default function Hero() {
   const scrollTo = (id) => {
@@ -23,20 +24,33 @@ export default function Hero() {
           transition={{ duration: 0.8, ease: 'easeOut' }}
           className="flex-shrink-0 order-first md:order-last"
         >
-          <div className="relative w-56 h-56 md:w-72 md:h-72">
-            {/* 旋转渐变边框 */}
-            <div className="absolute inset-0 rounded-full bg-gradient-pink-green p-0.5 animate-float">
-              <div className="w-full h-full rounded-full overflow-hidden bg-dark-bg">
-                <img
-                  src="https://pbs.twimg.com/media/Gz8GSs4b0AA-qfd?format=jpg&name=large"
-                  alt="Tracy Guo"
-                  className="w-full h-full object-cover"
-                  loading="eager"
-                />
-              </div>
-            </div>
+          <div className="relative animate-float">
             {/* 外发光 */}
-            <div className="absolute inset-0 rounded-full bg-gradient-pink-green opacity-20 blur-xl -z-10" />
+            <div
+              className="absolute -inset-4 opacity-20 blur-2xl rounded-3xl"
+              style={{ background: 'linear-gradient(135deg, #F472B6, #4ADE80)' }}
+            />
+            {/* 照片卡片 - 渐变边框 + 圆角矩形 */}
+            <div
+              className="relative rounded-3xl"
+              style={{
+                padding: '3px',
+                background: 'linear-gradient(135deg, #F472B6, #4ADE80)',
+              }}
+            >
+              <img
+                src={avatarImg}
+                alt="Tracy Guo"
+                className="block rounded-[22px]"
+                style={{
+                  width: '260px',
+                  height: '340px',
+                  objectFit: 'cover',
+                  objectPosition: 'top',
+                  display: 'block',
+                }}
+              />
+            </div>
           </div>
         </motion.div>
 

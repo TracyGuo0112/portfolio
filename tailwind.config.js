@@ -14,6 +14,9 @@ export default {
         'green-soft': '#BBF7D0',
         'green-deep': '#166534',
         'green-sage': '#9BC4BC',
+        // 冰蓝色系 - MetaSight 星云
+        'blue-glow': '#67E8F9',
+        'blue-deep': '#0891B2',
         // 暗黑背景
         'dark-bg': '#070711',
         'dark-surface': '#0d0d1a',

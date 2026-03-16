@@ -3,14 +3,16 @@ export default function GlassCard({ children, color = 'default', className = '',
   const borderClass = {
     pink: 'glass-card-pink hover:border-pink-glow/40',
     green: 'glass-card-green hover:border-green-glow/40',
+    blue: 'glass-card-blue hover:border-blue-glow/40',
     default: 'glass-card hover:border-white/10',
-  }[color]
+  }[color] ?? 'glass-card hover:border-white/10'
 
   const glowClass = {
     pink: 'hover:glow-pink',
     green: 'hover:glow-green',
+    blue: 'hover:glow-blue',
     default: '',
-  }[color]
+  }[color] ?? ''
 
   return (
     <div
