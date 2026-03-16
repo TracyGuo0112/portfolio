@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --pink-glow: rgba(244, 114, 182, 0.15);
+  --green-glow: rgba(74, 222, 128, 0.12);
+  --pink-border: rgba(244, 114, 182, 0.2);
+  --green-border: rgba(74, 222, 128, 0.2);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #070711;
+  color: #e5e7eb;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* 粉绿渐变文字工具类 */
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(135deg, #F472B6 0%, #4ADE80 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-reverse {
+    background: linear-gradient(135deg, #4ADE80 0%, #F472B6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* 玻璃卡片 */
+  .glass-card {
+    background: rgba(17, 24, 39, 0.6);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .glass-card-pink {
+    background: rgba(17, 24, 39, 0.6);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(244, 114, 182, 0.15);
+  }
+
+  .glass-card-green {
+    background: rgba(17, 24, 39, 0.6);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(74, 222, 128, 0.15);
+  }
+
+  /* 光晕效果 */
+  .glow-pink {
+    box-shadow: 0 0 40px rgba(244, 114, 182, 0.15), 0 0 80px rgba(244, 114, 182, 0.05);
+  }
+
+  .glow-green {
+    box-shadow: 0 0 40px rgba(74, 222, 128, 0.15), 0 0 80px rgba(74, 222, 128, 0.05);
+  }
+
+  .glow-pink-text {
+    text-shadow: 0 0 20px rgba(244, 114, 182, 0.5);
+  }
+}
+
+/* 自定义滚动条 */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d0d1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#F472B6, #4ADE80);
+  border-radius: 3px;
+}
+
+/* 选中文字颜色 */
+::selection {
+  background: rgba(244, 114, 182, 0.3);
+  color: #fff;
+}
